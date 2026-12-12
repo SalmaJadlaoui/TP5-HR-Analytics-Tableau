@@ -1,0 +1,12 @@
+# Fichiers de récupération Tableau
+*.twbr
+
+# Classeurs Tableau de travail non empaquetés
+*.twb
+
+# Fichiers système Windows
+Thumbs.db
+Desktop.ini
+
+# Fichiers système macOS
+.DS_Store
